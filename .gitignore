@@ -1,0 +1,32 @@
+# =========================
+# Fichiers et dossiers IDE
+# =========================
+.idea/
+*.iml
+*.iws
+
+# =========================
+# Build & dépendances
+# =========================
+target/
+out/
+build/
+.gradle/
+.mvn/
+
+# =========================
+# Fichiers de configuration locale (IMPORTANT !)
+# =========================
+src/main/resources/application.properties
+.env
+*.secret
+
+# =========================
+# Système & logs
+# =========================
+.DS_Store          # Mac
+Thumbs.db          # Windows
+logs/
+*.log
+*.tmp
+*.swp

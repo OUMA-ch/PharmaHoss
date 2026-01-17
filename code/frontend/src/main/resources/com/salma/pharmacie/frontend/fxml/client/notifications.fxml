@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.salma.pharmacie.frontend.controller.client.NotificationsControllerFX">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Notifications" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="Rechercher..." HBox.hgrow="ALWAYS"/>
+        <Button text="Rechercher" onAction="#search"/>
+        <Button text="Rafraîchir" onAction="#loadNotifications"/>
+    </HBox>
+
+    <TableView fx:id="table" columnResizePolicy="CONSTRAINED_RESIZE_POLICY" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="titreCol" text="Titre" prefWidth="180"/>
+            <TableColumn fx:id="messageCol" text="Message" prefWidth="520"/>
+            <TableColumn fx:id="dateCol" text="Date" prefWidth="180"/>
+        </columns>
+    </TableView>
+
+</VBox>
